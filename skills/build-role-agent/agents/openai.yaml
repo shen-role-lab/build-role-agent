@@ -1,0 +1,4 @@
+interface:
+  display_name: "搭建岗位智能体"
+  short_description: "从岗位资料和访谈提炼指令与知识库，在 ChatGPT 中创建项目并实测优化"
+  default_prompt: "用 $build-role-agent 按我提供的岗位资料，在 ChatGPT 创建仅限项目记忆的岗位智能体，配置指令和知识库并实测优化。"
